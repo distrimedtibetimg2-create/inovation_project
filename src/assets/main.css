@@ -1,0 +1,280 @@
+:root {
+  --primary: #041b75;
+  --secondary: #06075c;
+  --terciary: #ed272c;
+  --fourthiary: #cf0000;
+  --none-color: #ffffff;
+}
+body {
+  background-color: var(--none-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.header {
+  background: var(--primary);
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.home-button {
+  position: absolute;
+  right: 60px;
+  top: 50%;
+  transform: translateY(-1%);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.home-button img {
+  width: 22px;
+  height: 22px;
+  filter: brightness(0) invert(1);
+}
+.home-button:hover {
+  background: var(--secondary);
+}
+.container {
+  padding: 20px;
+}
+.home {
+  display: flex;
+  gap: 20px;
+}
+.menu-lateral {
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.menu-lateral button {
+  padding: 10px;
+  border: none;
+  background: var(--secondary);
+  color: white;
+  cursor: pointer;
+}
+.menu-lateral button:hover {
+  background: var(--primary);
+}
+.clientes {
+  flex: 1;
+  border: 1px solid #ccc;
+  padding: 15px;
+  background: #f9f9f9;
+}
+.clientes ul {
+  list-style: none;
+}
+.clientes li {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+.footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+.atualizar {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.lista {
+  border: 1px solid #ccc;
+  margin-top: 20px;
+}
+.linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+.linha input {
+  flex: 1;
+  margin-right: 10px;
+  padding: 5px;
+}
+.linha button {
+  background: var(--secondary);
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+.linha button:hover {
+  background: var(--primary);
+}
+.cadastro {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #f9f9f9;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+.cadastro h1 {
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.campo label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+.campo input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: 0.2s;
+}
+.campo input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+.btn {
+  align-self: flex-end;
+  padding: 10px 20px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.btn:hover {
+  background: var(--secondary);
+}
+.linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+.info {
+  flex: 1;
+}
+.acoes {
+  display: flex;
+  gap: 10px;
+}
+.info input {
+  width: 100%;
+  padding: 5px;
+}
+.linha .btn-excluir {
+  background: var(--terciary);
+}
+.linha .btn-excluir:hover {
+  background: var(--fourthiary);
+}
+.detalhes {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+}
+.detalhes h2 {
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+.detalhes p {
+  margin: 5px 0;
+}
+.detalhes button {
+  margin-top: 10px;
+  background: var(--secondary);
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+.detalhes button:hover {
+  background: var(--primary);
+}
+
+.lista-clientes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* card */
+.card-cliente {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 6px;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* hover bonito */
+.card-cliente:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* nome */
+.card-cliente h3 {
+  color: var(--primary);
+  margin-bottom: 5px;
+}
+
+/* email */
+.card-cliente p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* telefone */
+.card-cliente span {
+  font-size: 13px;
+  color: #888;
+}
+
+.clientes h1 {
+  color: var(--primary);
+  font-size: 22px;
+  margin-bottom: 15px;
+
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 5px;
+}
+
+.btn-excluir {
+  background: var(--terciary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-excluir:hover {
+  background: var(--fourthiary);
+}
