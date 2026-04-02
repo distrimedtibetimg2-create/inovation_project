@@ -121,6 +121,8 @@ Este projeto foi desenvolvido com foco em:
 - Aplicar boas práticas de organização
 - Simular um sistema pronto para produção
 
+- Segue link do deploy: https://inovation-project.vercel.app/
+
 ---
 
 ## 👨‍💻 Autor
